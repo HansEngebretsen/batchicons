@@ -22,12 +22,24 @@ One-click bulk SVG icon search and download. Pick a whole set of Material icons 
 <h3>Icon cart that follows you around</h3>
 </td>
 <td width="50%">
+<a href="demos/select@zoom.avif">
+<picture>
+<source media="(min-width: 1024px)" type="image/avif" srcset="demos/select@2x.avif">
+<source type="image/avif" srcset="demos/select.avif">
 <img src="demos/select.gif" alt="Icon cart that follows you around">
+</picture>
+</a>
 </td>
 </tr>
 <tr valign="top">
 <td width="50%">
+<a href="demos/range@zoom.avif">
+<picture>
+<source media="(min-width: 1024px)" type="image/avif" srcset="demos/range@2x.avif">
+<source type="image/avif" srcset="demos/range.avif">
 <img src="demos/range.gif" alt="Basic utilities, like shift + click">
+</picture>
+</a>
 </td>
 <td width="50%">
 <h3>Basic utilities, like shift + click</h3>
@@ -38,7 +50,13 @@ One-click bulk SVG icon search and download. Pick a whole set of Material icons 
 <h3>Comma-driven multi-search</h3>
 </td>
 <td width="50%">
+<a href="demos/search@zoom.avif">
+<picture>
+<source media="(min-width: 1024px)" type="image/avif" srcset="demos/search@2x.avif">
+<source type="image/avif" srcset="demos/search.avif">
 <img src="demos/search.gif" alt="Comma-driven multi-search">
+</picture>
+</a>
 </td>
 </tr>
 <tr valign="top">
